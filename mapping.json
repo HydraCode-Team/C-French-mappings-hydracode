@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "langId": "c",
+  "id": "fr",
+  "name": "French",
+  "nativeName": "Français",
+  "version": "11",
+  "modifiers": {
+    "const": "const",
+    "statique": "static",
+    "externe": "extern",
+    "volatile": "volatile",
+    "registre": "register"
+  },
+  "keywords": {
+    "pour": "for",
+    "si": "if",
+    "sinon": "else",
+    "tantque": "while",
+    "faire": "do",
+    "retourner": "return",
+    "interrompre": "break",
+    "continuer": "continue",
+    "selon": "switch",
+    "cas": "case",
+    "defaut": "default",
+    "aller_a": "goto",
+    "typedef": "typedef",
+    "structure": "struct",
+    "union": "union",
+    "enum": "enum",
+    "taille_de": "sizeof",
+    "auto": "auto",
+    "principal": "main",
+    "imprimer": "printf"
+  },
+  "types": {
+    "entier": "int",
+    "flottant": "float",
+    "caractere": "char",
+    "vide": "void",
+    "double": "double",
+    "long": "long",
+    "court": "short",
+    "non_signe": "unsigned",
+    "signe": "signed"
+  },
+  "literals": {
+    "vrai": "true",
+    "faux": "false",
+    "nul": "NULL"
+  },
+  "patterns": [],
+  "blockTemplate": {
+    "style": "braces",
+    "main": "entier principal()",
+    "class": "structure {NAME}",
+    "classTrailingSemicolon": true,
+    "method": "{SIGNATURE}",
+    "lineComment": "//",
+    "ifKeyword": "si",
+    "elseKeyword": "sinon",
+    "whileKeyword": "tantque",
+    "forKeyword": "pour",
+    "doKeyword": "faire",
+    "supportsDoWhile": true,
+    "forStyle": "c-style",
+    "switchKeyword": "selon",
+    "supportsTryCatch": false,
+    "print": "printf({TEXT})",
+    "printError": "fprintf(stderr, {TEXT})",
+    "preamble": {
+      "print": ["#include <stdio.h>"],
+      "printError": ["#include <stdio.h>"]
+    },
+    "varDecl": "{TYPE} {VAR}",
+    "typeOverrides": {
+      "cadena": "caractere*",
+      "booleano": "entier",
+      "var": "entier"
+    },
+    "returnKeyword": "retourner",
+    "throwTemplate": null,
+    "breakKeyword": "interrompre",
+    "continueKeyword": "continuer"
+  }
+}
